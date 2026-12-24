@@ -1,0 +1,10 @@
+{
+  "gonggao": "欢迎使用新版超级直播，官方原版更新版本",
+  "ggtime": 5,
+  "db": {
+    "url": "http://ahtv.opify.online/live.db.gz",
+    "uptime": 1798035839
+  },
+  "ads": [],
+  "plugin": []
+}
